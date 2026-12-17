@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html><head><style>
+body{font-family:Arial,sans-serif;background:#eef2f7;padding:30px;}
+.card{background:#fff;max-width:420px;margin:auto;padding:25px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.15);}
+h2{color:#1f5c8b;margin-top:0;}
+label{font-weight:bold;font-size:13px;}
+input[type=text],input[type=password],input[type=email]{width:100%;padding:7px;margin:4px 0 12px;box-sizing:border-box;border:1px solid #bbb;border-radius:4px;}
+button{background:#1f5c8b;color:#fff;border:0;padding:8px 18px;border-radius:4px;cursor:pointer;}
+</style></head><body><div class="card">
+<h2>Sign Up</h2>
+<form action="signup" method="post">
+ <label>Username</label>
+ <input type="text" name="username" required>
+ <label>Password</label>
+ <input type="password" name="password" required>
+ <label>Email</label>
+ <input type="email" name="email" required>
+ <button type="submit">Sign up</button>
+</form>
+<p style="font-size:13px">Already a user? <a href="login.html">Login</a></p>
+</div></body></html>

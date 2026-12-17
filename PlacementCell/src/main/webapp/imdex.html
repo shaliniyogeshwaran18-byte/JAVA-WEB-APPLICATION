@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><body>
+<h2>Placement Registration</h2>
+<form action="register" method="post">
+ Name: <input type="text" name="name" required><br><br>
+ Register No: <input type="text" name="regno" required pattern="[0-9A-Za-z]{10,12}"><br><br>
+ Email: <input type="email" name="email" required><br><br>
+ CGPA: <input type="number" step="0.01" min="0" max="10" name="cgpa" required><br><br>
+ Company:
+ <select name="company">
+  <option>TCS</option><option>Infosys</option>
+  <option>Zoho</option><option>Wipro</option>
+ </select><br><br>
+ Role:
+ <input type="radio" name="role" value="Developer" required>Developer
+ <input type="radio" name="role" value="Tester">Tester
+ <input type="radio" name="role" value="Analyst">Analyst<br><br>
+ Skills:
+ <input type="checkbox" name="skills" value="Java">Java
+ <input type="checkbox" name="skills" value="Python">Python
+ <input type="checkbox" name="skills" value="SQL">SQL
+ <input type="checkbox" name="skills" value="Web">Web<br><br>
+ Remarks:<br><textarea name="remarks" rows="3" cols="30"></textarea><br><br>
+ <input type="submit" value="Register">
+</form>
+</body></html>
