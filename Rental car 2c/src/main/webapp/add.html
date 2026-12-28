@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Car Rental</title>
+<style>
+body {
+    font-family: Arial;
+    background: #eef2f7;
+}
+.container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    box-sizing: border-box;
+}
+button {
+    background: #24577a;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h2>Add Car Rental</h2>
+
+<form action="add.jsp" method="post">
+
+Car Model:
+<input type="text" name="carModel" required>
+
+Days:
+<input type="number" name="days" min="1" required>
+
+Rate Per Day:
+<input type="number" name="rate" step="0.01" min="0" required>
+
+Driver:
+<input type="text" name="driver" required>
+
+<button type="submit">Save</button>
+
+</form>
+
+</div>
+</body>
+</html>
